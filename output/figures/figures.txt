@@ -1,0 +1,3 @@
+Figure 1 is powerbeta1.pdf.
+Figure 2 is dgpcdf.pdf.
+Figure 3 is vtransform_examples.pdf.

@@ -1,0 +1,5 @@
+Table 1: table_scaledt_mono
+Table 2: table_scaledt_bi
+Table 3: tableBetaGarch_mono
+Table 4: tableBetaGarch_bi
+Table 5: tableBetaGarch_adaptiveV

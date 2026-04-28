@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+_targets/
+empirical/bloomberg
+output/tables/*.html
+output/tables/*.tex
+output/figures/*.pdf
+
